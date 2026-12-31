@@ -1,0 +1,22 @@
+@"
+raw/
+processed/
+data/
+vector_db/
+chroma_db/
+*.sqlite3
+.env
+.env.*
+*.key
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+*.log
+"@ | Set-Content -Path .gitignore -Encoding UTF8
+*.zip
